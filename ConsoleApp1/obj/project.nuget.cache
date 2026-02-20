@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "NKACiJJ5PXI=",
+  "success": true,
+  "projectFilePath": "/Users/thang1/DapperBoardGamesAnalitycs/ConsoleApp1/ConsoleApp1.csproj",
+  "expectedPackageFiles": [
+    "/Users/thang1/.nuget/packages/dapper/2.1.66/dapper.2.1.66.nupkg.sha512"
+  ],
+  "logs": []
+}
